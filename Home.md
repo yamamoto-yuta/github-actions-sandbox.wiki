@@ -1,11 +1,17 @@
 
-`act` の動作確認
+**`act` の動作確認**
 
 ```
 $ act -j hello_world
 ```
 
-GitHubトークンを利用したワークフローの動作確認
+**GitHubトークンを利用したワークフローの動作確認**
+準備：
+1. [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) を作る（権限はrepoを許可でOK）
+1. `.secrets.sample` ファイルを複製して `.secrets` ファイルを作成し、 `GITHUB_TOKEN` に作成したトークンを設定
+
+参考：
+- [nektos/act: Run your GitHub Actions locally 🚀](https://github.com/nektos/act#github_token)
 
 ```
 $ act -j github_token_sample
