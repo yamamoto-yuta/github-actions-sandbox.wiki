@@ -1,5 +1,9 @@
 色々試したメモを残す場所。
 
+## 参考
+
+- [GitHub Actions: ENVをシェルスクリプトで追加するときの仕様](https://zenn.dev/kyome/articles/a89fd954c5936f)
+
 ## 雑多
 
 - `act` で動作確認する前に、 `-l` で対象ワークフロー確認したり、 `-n` でdry-runしたりすると効率よくなりそう
